@@ -1,0 +1,59 @@
+[33mcommit 72c91f20a48584b962f401a52a4ef5b6ef1159bc[m
+Author: hieu <quangngochieu266@gmail.com>
+Date:   Tue Dec 8 10:58:37 2026 +0700
+
+    index on main: 094fd89 push code
+
+ .idea/.gitignore                                      | 10 [32m++++++++++[m
+ .idea/AIss1.iml                                       |  9 [32m+++++++++[m
+ .idea/misc.xml                                        |  6 [32m++++++[m
+ .idea/modules.xml                                     |  8 [32m++++++++[m
+ .idea/vcs.xml                                         |  8 [32m++++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app                      |  1 [31m-[m
+ CNTT3_AIDD_Session01_P3/todo-app/package.json         |  4 [32m++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/src/app.js           |  6 [32m++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/src/filters.js       | 11 [32m+++++++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/src/render.js        |  6 [32m++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/src/report.js        | 17 [32m+++++++++++++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/src/tasks.js         | 10 [32m++++++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/test/filters.test.js | 11 [32m+++++++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/test/render.test.js  |  7 [32m+++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/test/tasks.test.js   |  8 [32m++++++++[m
+ CNTT3_AIDD_Session01_P3/todo-app/thu_bao_cao.js       |  6 [32m++++++[m
+ N3/todo-n3                                            |  1 [31m-[m
+ N3/todo-n3/.gitignore                                 |  2 [32m++[m
+ N3/todo-n3/package.json                               |  4 [32m++++[m
+ N3/todo-n3/src/app.js                                 |  3 [32m+++[m
+ N3/todo-n3/src/filters.js                             | 11 [32m+++++++++++[m
+ N3/todo-n3/src/render.js                              |  6 [32m++++++[m
+ N3/todo-n3/src/tasks.js                               |  9 [32m+++++++++[m
+ N3/todo-n3/test/filters.test.js                       | 11 [32m+++++++++++[m
+ N3/todo-n3/test/render.test.js                        |  7 [32m+++++++[m
+ N3/todo-n3/test/tasks.test.js                         |  8 [32m++++++++[m
+ 26 files changed, 188 insertions(+), 2 deletions(-)
+ create mode 100644 .idea/.gitignore
+ create mode 100644 .idea/AIss1.iml
+ create mode 100644 .idea/misc.xml
+ create mode 100644 .idea/modules.xml
+ create mode 100644 .idea/vcs.xml
+ delete mode 160000 CNTT3_AIDD_Session01_P3/todo-app
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/package.json
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/src/app.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/src/filters.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/src/render.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/src/report.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/src/tasks.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/test/filters.test.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/test/render.test.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/test/tasks.test.js
+ create mode 100644 CNTT3_AIDD_Session01_P3/todo-app/thu_bao_cao.js
+ delete mode 160000 N3/todo-n3
+ create mode 100644 N3/todo-n3/.gitignore
+ create mode 100644 N3/todo-n3/package.json
+ create mode 100644 N3/todo-n3/src/app.js
+ create mode 100644 N3/todo-n3/src/filters.js
+ create mode 100644 N3/todo-n3/src/render.js
+ create mode 100644 N3/todo-n3/src/tasks.js
+ create mode 100644 N3/todo-n3/test/filters.test.js
+ create mode 100644 N3/todo-n3/test/render.test.js
+ create mode 100644 N3/todo-n3/test/tasks.test.js
